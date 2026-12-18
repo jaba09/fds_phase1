@@ -1,0 +1,26 @@
+Fri Dec 18 11:43:59 UTC 2026
+ 12:43:59 up 38 days, 17:49,  2 users,  load average: 15.68, 15.72, 15.75
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        24Gi       2.4Gi       333Mi        37Gi        38Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   62G   35G  64% /home/ubuntu/fds_aitana/fds_phase1
+16  0      0 2519268 718828 38134428    0    0     0     0 16730 1934 96  0  3  0  0  0
+
+real	0m0.278s
+user	0m0.156s
+sys	0m0.008s
+Fri Dec 18 11:44:02 UTC 2026
+ 12:44:02 up 38 days, 17:49,  2 users,  load average: 15.54, 15.69, 15.74
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        24Gi       2.4Gi       333Mi        37Gi        38Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   62G   35G  64% /home/ubuntu/fds_aitana/fds_phase1
+16  0      0 2508336 718828 38134468    0    0     0     0 16582 1772 97  0  3  0  0  0
+jet steps=300 max_div_error=1.4728e-10 CFL=0.259451 peak_w=5.02474 jet_u=1.76138 jet_delta_K=103.354 mass_residual_kg=4.05009e-13 energy_residual_J=-4.61092e-07
+
+real	0m1.199s
+user	0m1.146s
+sys	0m0.043s
+Jet history matches v3

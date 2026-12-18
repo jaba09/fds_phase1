@@ -1,0 +1,17 @@
+Fri Dec 18 11:35:46 UTC 2026
+ 12:35:46 up 38 days, 17:41,  2 users,  load average: 15.70, 15.73, 15.73
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        24Gi       2.4Gi       333Mi        37Gi        38Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   62G   35G  64% /home/ubuntu/fds_aitana/fds_phase1
+15  0      0 2558204 718800 38127216    0    0     0     0 16560 1707 96  0  3  0  0  0
+test_interpolation (test_analysis.Analysis.test_interpolation) ... ok
+test_smoke (test_analysis.Analysis.test_smoke) ... ok
+test_case (test_cases.Tests.test_case) ... ok
+test_scalar (test_cases.Tests.test_scalar) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.091s
+
+OK

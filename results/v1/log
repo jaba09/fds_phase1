@@ -1,0 +1,52 @@
+Fri Dec 18 11:35:22 UTC 2026
+ 12:35:22 up 38 days, 17:41,  3 users,  load average: 15.71, 15.74, 15.74
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        24Gi       2.4Gi       333Mi        37Gi        38Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   62G   35G  64% /home/ubuntu/fds_aitana/fds_phase1
+16  0      0 2539128 718800 38126668    0    0     0     0 16701 1865 96  0  4  0  0  0
+rest steps=100 max_div_error=0 CFL=0 peak_w=0 jet_u=0 jet_delta_K=0 mass_residual_kg=0 energy_residual_J=0
+
+real	0m0.055s
+user	0m0.038s
+sys	0m0.013s
+Fri Dec 18 11:35:23 UTC 2026
+ 12:35:23 up 38 days, 17:41,  3 users,  load average: 15.57, 15.71, 15.73
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        24Gi       2.4Gi       333Mi        37Gi        38Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   62G   35G  64% /home/ubuntu/fds_aitana/fds_phase1
+17  0      0 2539128 718800 38126672    0    0     0     0 16691 1680 97  1  3  0  0  0
+pocket steps=100 max_div_error=6.65337e-11 CFL=0.0109192 peak_w=0.217014 jet_u=0.0103765 jet_delta_K=2.02275e-09 mass_residual_kg=3.2685e-13 energy_residual_J=3.10543e-07
+
+real	0m0.360s
+user	0m0.341s
+sys	0m0.018s
+Fri Dec 18 11:35:24 UTC 2026
+ 12:35:24 up 38 days, 17:41,  3 users,  load average: 15.57, 15.71, 15.73
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        24Gi       2.4Gi       333Mi        37Gi        38Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   62G   35G  64% /home/ubuntu/fds_aitana/fds_phase1
+16  0      0 2550328 718800 38126684    0    0     0     0 16712 1867 96  1  3  0  0  0
+plume steps=100 max_div_error=1.38969e-10 CFL=0.105729 peak_w=2.06338 jet_u=0.0493182 jet_delta_K=1.36421e-09 mass_residual_kg=3.41061e-13 energy_residual_J=-1.52708e-07
+
+real	0m0.383s
+user	0m0.373s
+sys	0m0.008s
+Fri Dec 18 11:35:26 UTC 2026
+ 12:35:26 up 38 days, 17:41,  2 users,  load average: 15.57, 15.71, 15.73
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        24Gi       2.4Gi       333Mi        37Gi        38Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   62G   35G  64% /home/ubuntu/fds_aitana/fds_phase1
+16  0      0 2550624 718800 38126680    0    0     0     0 16544 1884 95  0  4  0  0  0
+jet steps=300 max_div_error=2.93344e-10 CFL=0.220707 peak_w=4.34951 jet_u=0.825378 jet_delta_K=193.885 mass_residual_kg=2.59348e-13 energy_residual_J=-8.09669e-08
+
+real	0m1.268s
+user	0m1.227s
+sys	0m0.036s

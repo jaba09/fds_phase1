@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "wall_s": 4.634089041966945,
+  "source_kJ": 250.0000026285,
+  "target_kJ": 250.0,
+  "max_ramp_error_fraction": 9.798999999988123e-05,
+  "final_room_C": 32.112916,
+  "samples": 13,
+  "comparison": {
+    "T_room_mean": {
+      "unit": "C",
+      "bias": 4.753670657744374,
+      "mae": 4.753670657744374,
+      "rmse": 5.650693785427194
+    }
+  }
+}

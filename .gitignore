@@ -1,0 +1,19 @@
+# Live simulations and local diagnostics
+/runs/
+/results/host.log
+/results/**/resources.log
+# Keep reviewed verification data and reference fixtures
+/results/**/room
+/results/**/momentum
+/results/**/pressure
+/results/**/door
+/results/*repeat*/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
+*.o
+a.out
+/build/

@@ -1,0 +1,124 @@
+{
+  "case": {
+    "chid": "smoke_test",
+    "dx_m": 0.2,
+    "nominal_kw": 100,
+    "duration_s": 3,
+    "source_mode": "convective_heat_only",
+    "roof": false,
+    "mesh_ijk": [
+      30,
+      20,
+      16
+    ],
+    "cells": 9600,
+    "room_cells": 2592,
+    "room_bounds": [
+      0,
+      3.6,
+      0,
+      2.4,
+      0,
+      2.4
+    ],
+    "domain_bounds": [
+      -0.8,
+      5.2,
+      -0.8,
+      3.2,
+      0.0,
+      3.2
+    ]
+  },
+  "samples": 13,
+  "final_time_s": 3.0,
+  "devices": {
+    "T_center_z0.3": {
+      "units": "C",
+      "min": 20.0,
+      "max": 535.12364,
+      "final": 492.51745
+    },
+    "U_door_z0.3": {
+      "units": "m/s",
+      "min": 0.0060328469,
+      "max": 0.17353304,
+      "final": 0.16116298
+    },
+    "T_center_z0.6": {
+      "units": "C",
+      "min": 19.999789,
+      "max": 349.14138,
+      "final": 349.14138
+    },
+    "U_door_z0.6": {
+      "units": "m/s",
+      "min": -0.0029891352,
+      "max": 0.18025154,
+      "final": 0.17682111
+    },
+    "T_center_z1": {
+      "units": "C",
+      "min": 19.999824,
+      "max": 245.57279,
+      "final": 245.57279
+    },
+    "U_door_z1": {
+      "units": "m/s",
+      "min": -0.0022942409,
+      "max": 0.23048459,
+      "final": 0.23048459
+    },
+    "T_center_z1.4": {
+      "units": "C",
+      "min": 19.999775,
+      "max": 229.27138,
+      "final": 191.59756
+    },
+    "U_door_z1.4": {
+      "units": "m/s",
+      "min": 0.0021006631,
+      "max": 0.38890173,
+      "final": 0.38890173
+    },
+    "T_center_z1.8": {
+      "units": "C",
+      "min": 19.999818,
+      "max": 179.38436,
+      "final": 146.60996
+    },
+    "U_door_z1.8": {
+      "units": "m/s",
+      "min": -0.0028498692,
+      "max": 0.34025995,
+      "final": 0.17011574
+    },
+    "T_center_z2.2": {
+      "units": "C",
+      "min": 19.999801,
+      "max": 158.05279,
+      "final": 123.74257
+    },
+    "T_room_mean": {
+      "units": "C",
+      "min": 20.0,
+      "max": 32.112916,
+      "final": 32.112916
+    },
+    "source_flux": {
+      "units": "kW/m2",
+      "min": -625.0,
+      "max": 0.0,
+      "final": -625.0
+    }
+  },
+  "run": {
+    "status": "completed",
+    "returncode": 0,
+    "elapsed_wall_s": 4.634089041966945,
+    "requested_threads": 1,
+    "allocated_thread_hours_estimate": 0.001287246956101929,
+    "executable": "/home/ubuntu/FDS/FDS-6.11.2_SMV-6.11.3/bin/fds",
+    "input": "smoke_test.fds"
+  }
+}
