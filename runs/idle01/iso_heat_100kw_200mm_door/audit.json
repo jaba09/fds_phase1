@@ -1,0 +1,9 @@
+{
+  "passed": false,
+  "wall_s": 1267.0405036178418,
+  "source_kJ": 11909.41981765381,
+  "target_kJ": 11950.0,
+  "max_ramp_error_fraction": 0.04070544999999992,
+  "final_room_C": 132.54066,
+  "samples": 481
+}

@@ -1,0 +1,9 @@
+Sat Dec 19 15:07:52 UTC 2026
+ 16:07:52 up 39 days, 21:13,  2 users,  load average: 16.63, 16.32, 16.15
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        24Gi       4.1Gi       342Mi        35Gi        38Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   62G   35G  64% /home/ubuntu/fds_aitana/fds_phase1
+15  0      0 4299584 719216 36120408    0    0     0     0 16524 1752 96  0  4  0  0  0
+Face damping, unchanged outlet, directional momentum and conservation passed.

@@ -1,0 +1,9 @@
+Sat Dec 19 12:42:28 UTC 2026
+ 13:42:28 up 39 days, 18:48,  2 users,  load average: 17.20, 16.57, 16.14
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        24Gi       4.2Gi       342Mi        35Gi        38Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   62G   35G  64% /home/ubuntu/fds_aitana/fds_phase1
+15  0      0 4408152 718964 36006104    0    0     0     0 16746 1992 98  0  2  0  0  0
+pilot steps=1000 max_div_error=1.89333e-10 CFL=0.259451 peak_w=5.02474 jet_u=1.76138 jet_delta_K=127.949 mass_residual_kg=3.37508e-13 energy_residual_J=-5.86035e-07

@@ -1,0 +1,9 @@
+{
+  "status": "completed",
+  "returncode": 0,
+  "elapsed_wall_s": 13490.973644793034,
+  "requested_threads": 1,
+  "allocated_thread_hours_estimate": 3.747492679109176,
+  "executable": "/home/ubuntu/FDS/FDS-6.11.2_SMV-6.11.3/bin/fds",
+  "input": "iso_heat_100kw_100mm_door.fds"
+}

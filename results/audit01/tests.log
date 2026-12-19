@@ -1,0 +1,9 @@
+test_interpolation (test_analysis.Analysis.test_interpolation) ... ok
+test_irregular_intervals (test_analysis.Analysis.test_irregular_intervals) ... ok
+test_room_and_smoke_overlap (test_analysis.Analysis.test_room_and_smoke_overlap) ... ok
+test_smoke (test_analysis.Analysis.test_smoke) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.021s
+
+OK

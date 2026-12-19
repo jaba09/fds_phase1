@@ -1,0 +1,166 @@
+claude: 1 windows (created Wed Dec  9 18:59:13 2026)
+fds-research-agent: 1 windows (created Fri Dec 18 12:32:47 2026)
+gri30: 1 windows (created Sun Nov 15 13:40:02 2026)
+gri30_moe: 1 windows (created Thu Nov 19 15:32:37 2026)
+pc_moe_nox: 1 windows (created Wed Dec  9 13:32:16 2026)
+phase2-independent: 1 windows (created Sat Dec 19 14:12:40 2026)
+    PID COMMAND          NI %CPU
+3630587 python           19  190
+3630588 python           19  190
+3630594 python           19  190
+3630593 python           19  190
+3630589 python           19  188
+3630590 python           19  188
+3630592 python           19  188
+3630591 python           19  188
+3630070 2.1.319           0  0.8
+2357773 2.1.319           0  0.4
+1028640 agy               0  0.2
+Sat Dec 19 13:13:30 UTC 2026
+ 14:13:30 up 39 days, 19:19,  2 users,  load average: 16.66, 16.09, 15.98
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        24Gi       4.2Gi       342Mi        35Gi        38Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   62G   35G  64% /
+19  0      0 4416848 719000 36022112    0    0     0     0 17348 2993 97  1  3  0  0  0
+door t=5.01 cell=1007 u=-0.0195651 pressure_du=-0.00298298 transport_du=0.000258643 incoming_kinetic_W=0
+door t=6.01 cell=737 u=-0.241812 pressure_du=-0.00435148 transport_du=0.00289757 incoming_kinetic_W=0
+door t=7.01 cell=737 u=-0.285673 pressure_du=-0.00310315 transport_du=0.00331014 incoming_kinetic_W=0
+door t=8.01 cell=575 u=-0.287847 pressure_du=-0.00369352 transport_du=0.00327185 incoming_kinetic_W=0
+door t=9.01 cell=89 u=-0.381393 pressure_du=-0.00679376 transport_du=0.00571604 incoming_kinetic_W=0
+door t=10.01 cell=143 u=-0.490684 pressure_du=-0.0100773 transport_du=0.00908528 incoming_kinetic_W=0
+door t=11.01 cell=143 u=-0.581481 pressure_du=-0.0130026 transport_du=0.0122273 incoming_kinetic_W=0
+door t=12.01 cell=143 u=-0.654397 pressure_du=-0.01558 transport_du=0.0149385 incoming_kinetic_W=0
+door t=13.01 cell=143 u=-0.71713 pressure_du=-0.0180633 transport_du=0.0174914 incoming_kinetic_W=0
+door t=14.01 cell=143 u=-0.776134 pressure_du=-0.0206715 transport_du=0.0200992 incoming_kinetic_W=0
+door t=15.01 cell=89 u=-0.837906 pressure_du=-0.0235956 transport_du=0.0230017 incoming_kinetic_W=0
+door t=16.01 cell=89 u=-0.896209 pressure_du=-0.0263031 transport_du=0.0258097 incoming_kinetic_W=0
+door t=17.01 cell=143 u=-0.938701 pressure_du=-0.0281202 transport_du=0.0278033 incoming_kinetic_W=0
+door t=18.01 cell=143 u=-0.964515 pressure_du=-0.0291438 transport_du=0.028948 incoming_kinetic_W=0
+door t=19.01 cell=143 u=-0.983843 pressure_du=-0.0300507 transport_du=0.0298624 incoming_kinetic_W=0
+door t=20.01 cell=143 u=-1.00559 pressure_du=-0.0312618 transport_du=0.0310392 incoming_kinetic_W=0
+door t=21.01 cell=143 u=-1.0302 pressure_du=-0.0326813 transport_du=0.0324449 incoming_kinetic_W=0
+door t=22.01 cell=143 u=-1.05488 pressure_du=-0.0340867 transport_du=0.0338607 incoming_kinetic_W=0
+door t=23.01 cell=143 u=-1.07769 pressure_du=-0.0353477 transport_du=0.0351446 incoming_kinetic_W=0
+door t=24.01 cell=143 u=-1.09764 pressure_du=-0.0364231 transport_du=0.0362502 incoming_kinetic_W=0
+door t=25.01 cell=143 u=-1.1142 pressure_du=-0.0373111 transport_du=0.0371705 incoming_kinetic_W=0
+door t=26.01 cell=143 u=-1.12766 pressure_du=-0.0380431 transport_du=0.0379268 incoming_kinetic_W=0
+door t=27.01 cell=143 u=-1.1394 pressure_du=-0.0387006 transport_du=0.0385926 incoming_kinetic_W=0
+door t=28.01 cell=143 u=-1.15087 pressure_du=-0.0393611 transport_du=0.0392525 incoming_kinetic_W=0
+door t=29.01 cell=143 u=-1.16239 pressure_du=-0.0400367 transport_du=0.0399292 incoming_kinetic_W=0
+door t=30.01 cell=143 u=-1.17357 pressure_du=-0.040702 transport_du=0.0405997 incoming_kinetic_W=0
+door t=31.01 cell=143 u=-1.18411 pressure_du=-0.0413331 transport_du=0.0412374 incoming_kinetic_W=0
+door t=32.01 cell=143 u=-1.19392 pressure_du=-0.0419174 transport_du=0.0418289 incoming_kinetic_W=0
+door t=33.01 cell=143 u=-1.20284 pressure_du=-0.0424418 transport_du=0.0423626 incoming_kinetic_W=0
+door t=34.01 cell=89 u=-1.21074 pressure_du=-0.0429035 transport_du=0.0428338 incoming_kinetic_W=0
+door t=35.01 cell=143 u=-1.21778 pressure_du=-0.0433213 transport_du=0.0432578 incoming_kinetic_W=0
+door t=36.01 cell=143 u=-1.22435 pressure_du=-0.0437183 transport_du=0.043658 incoming_kinetic_W=0
+door t=37.01 cell=143 u=-1.23063 pressure_du=-0.0441002 transport_du=0.0440428 incoming_kinetic_W=0
+door t=38.01 cell=89 u=-1.23655 pressure_du=-0.0444609 transport_du=0.0444072 incoming_kinetic_W=0
+door t=39.01 cell=89 u=-1.24205 pressure_du=-0.0447961 transport_du=0.0447465 incoming_kinetic_W=0
+door t=40.01 cell=143 u=-1.24713 pressure_du=-0.0451067 transport_du=0.0450609 incoming_kinetic_W=0
+door t=41.01 cell=143 u=-1.25182 pressure_du=-0.0453937 transport_du=0.0453515 incoming_kinetic_W=0
+door t=42.01 cell=143 u=-1.25614 pressure_du=-0.0456584 transport_du=0.0456194 incoming_kinetic_W=0
+door t=43.01 cell=89 u=-1.26014 pressure_du=-0.0459063 transport_du=0.04587 incoming_kinetic_W=0
+door t=44.01 cell=89 u=-1.26387 pressure_du=-0.0461383 transport_du=0.0461046 incoming_kinetic_W=0
+door t=45.01 cell=89 u=-1.26734 pressure_du=-0.0463552 transport_du=0.0463239 incoming_kinetic_W=0
+door t=46.01 cell=143 u=-1.27056 pressure_du=-0.0465579 transport_du=0.0465288 incoming_kinetic_W=0
+door t=47.01 cell=143 u=-1.27355 pressure_du=-0.0467463 transport_du=0.0467194 incoming_kinetic_W=0
+door t=48.01 cell=143 u=-1.27631 pressure_du=-0.0469208 transport_du=0.046896 incoming_kinetic_W=0
+door t=49.01 cell=89 u=-1.27886 pressure_du=-0.047082 transport_du=0.0470592 incoming_kinetic_W=0
+door t=50.01 cell=143 u=-1.2812 pressure_du=-0.0472315 transport_du=0.0472104 incoming_kinetic_W=0
+door t=51.01 cell=143 u=-1.28338 pressure_du=-0.0473716 transport_du=0.0473519 incoming_kinetic_W=0
+door t=52.01 cell=143 u=-1.28542 pressure_du=-0.0475032 transport_du=0.0474848 incoming_kinetic_W=0
+door t=53.01 cell=143 u=-1.28732 pressure_du=-0.0476263 transport_du=0.0476092 incoming_kinetic_W=0
+door t=54.01 cell=89 u=-1.28909 pressure_du=-0.0477415 transport_du=0.0477255 incoming_kinetic_W=0
+door t=55.01 cell=89 u=-1.29074 pressure_du=-0.0478493 transport_du=0.0478344 incoming_kinetic_W=0
+door t=56.01 cell=89 u=-1.29228 pressure_du=-0.0479499 transport_du=0.0479361 incoming_kinetic_W=0
+door t=57.01 cell=89 u=-1.29371 pressure_du=-0.0480434 transport_du=0.0480306 incoming_kinetic_W=0
+door t=58.01 cell=143 u=-1.29503 pressure_du=-0.04813 transport_du=0.0481181 incoming_kinetic_W=0
+door t=59.01 cell=89 u=-1.29625 pressure_du=-0.0482103 transport_du=0.0481993 incoming_kinetic_W=0
+door t=60.01 cell=143 u=-1.29738 pressure_du=-0.048285 transport_du=0.0482748 incoming_kinetic_W=0
+door t=61.01 cell=143 u=-1.29842 pressure_du=-0.0483543 transport_du=0.0483449 incoming_kinetic_W=0
+door t=62.01 cell=143 u=-1.29939 pressure_du=-0.0484184 transport_du=0.0484098 incoming_kinetic_W=0
+door t=63.01 cell=143 u=-1.30028 pressure_du=-0.0484777 transport_du=0.0484697 incoming_kinetic_W=0
+door t=64.01 cell=89 u=-1.30111 pressure_du=-0.0485328 transport_du=0.0485254 incoming_kinetic_W=0
+door t=65.01 cell=89 u=-1.30187 pressure_du=-0.048584 transport_du=0.0485771 incoming_kinetic_W=0
+door t=66.01 cell=89 u=-1.30258 pressure_du=-0.0486316 transport_du=0.0486253 incoming_kinetic_W=0
+door t=67.01 cell=143 u=-1.30324 pressure_du=-0.048676 transport_du=0.0486701 incoming_kinetic_W=0
+door t=68.01 cell=143 u=-1.30385 pressure_du=-0.0487173 transport_du=0.0487118 incoming_kinetic_W=0
+door t=69.01 cell=143 u=-1.30442 pressure_du=-0.048756 transport_du=0.0487508 incoming_kinetic_W=0
+door t=70.01 cell=143 u=-1.30495 pressure_du=-0.0487921 transport_du=0.0487874 incoming_kinetic_W=0
+door t=71.01 cell=143 u=-1.30545 pressure_du=-0.0488262 transport_du=0.0488217 incoming_kinetic_W=0
+door t=72.01 cell=143 u=-1.30592 pressure_du=-0.0488582 transport_du=0.048854 incoming_kinetic_W=0
+door t=73.01 cell=143 u=-1.30635 pressure_du=-0.0488881 transport_du=0.0488842 incoming_kinetic_W=0
+door t=74.01 cell=143 u=-1.30676 pressure_du=-0.0489159 transport_du=0.0489123 incoming_kinetic_W=0
+door t=75.01 cell=143 u=-1.30714 pressure_du=-0.0489417 transport_du=0.0489383 incoming_kinetic_W=0
+door t=76.01 cell=143 u=-1.30749 pressure_du=-0.0489658 transport_du=0.0489626 incoming_kinetic_W=0
+door t=77.01 cell=143 u=-1.30781 pressure_du=-0.0489881 transport_du=0.0489852 incoming_kinetic_W=0
+door t=78.01 cell=143 u=-1.30811 pressure_du=-0.0490088 transport_du=0.0490061 incoming_kinetic_W=0
+door t=79.01 cell=89 u=-1.30839 pressure_du=-0.049028 transport_du=0.0490255 incoming_kinetic_W=0
+door t=80.01 cell=89 u=-1.30865 pressure_du=-0.0490457 transport_du=0.0490434 incoming_kinetic_W=0
+door t=81.01 cell=89 u=-1.30889 pressure_du=-0.0490622 transport_du=0.0490601 incoming_kinetic_W=0
+door t=82.01 cell=143 u=-1.30911 pressure_du=-0.0490775 transport_du=0.0490755 incoming_kinetic_W=0
+door t=83.01 cell=89 u=-1.30931 pressure_du=-0.0490917 transport_du=0.0490899 incoming_kinetic_W=0
+door t=84.01 cell=89 u=-1.3095 pressure_du=-0.0491049 transport_du=0.0491032 incoming_kinetic_W=0
+door t=85.01 cell=89 u=-1.30968 pressure_du=-0.0491171 transport_du=0.0491155 incoming_kinetic_W=0
+door t=86.01 cell=89 u=-1.30984 pressure_du=-0.0491284 transport_du=0.049127 incoming_kinetic_W=0
+door t=87.01 cell=89 u=-1.30999 pressure_du=-0.0491389 transport_du=0.0491376 incoming_kinetic_W=0
+door t=88.01 cell=89 u=-1.31013 pressure_du=-0.0491487 transport_du=0.0491474 incoming_kinetic_W=0
+door t=89.01 cell=89 u=-1.31026 pressure_du=-0.0491577 transport_du=0.0491565 incoming_kinetic_W=0
+door t=90.01 cell=89 u=-1.31038 pressure_du=-0.0491661 transport_du=0.049165 incoming_kinetic_W=0
+door t=91.01 cell=89 u=-1.31049 pressure_du=-0.0491738 transport_du=0.0491728 incoming_kinetic_W=0
+door t=92.01 cell=89 u=-1.31059 pressure_du=-0.049181 transport_du=0.0491801 incoming_kinetic_W=0
+door t=93.01 cell=89 u=-1.31069 pressure_du=-0.0491877 transport_du=0.0491868 incoming_kinetic_W=0
+door t=94.01 cell=89 u=-1.31078 pressure_du=-0.0491939 transport_du=0.0491931 incoming_kinetic_W=0
+door t=95.01 cell=89 u=-1.31086 pressure_du=-0.0491996 transport_du=0.0491989 incoming_kinetic_W=0
+door t=96.01 cell=89 u=-1.31093 pressure_du=-0.0492049 transport_du=0.0492042 incoming_kinetic_W=0
+door t=97.01 cell=89 u=-1.311 pressure_du=-0.0492098 transport_du=0.0492092 incoming_kinetic_W=0
+door t=98.01 cell=89 u=-1.31107 pressure_du=-0.0492143 transport_du=0.0492138 incoming_kinetic_W=0
+door t=99.01 cell=143 u=-1.31113 pressure_du=-0.0492185 transport_du=0.049218 incoming_kinetic_W=0
+door t=100.01 cell=89 u=-1.31118 pressure_du=-0.0492224 transport_du=0.0492219 incoming_kinetic_W=0
+door t=101.01 cell=89 u=-1.31123 pressure_du=-0.049226 transport_du=0.0492256 incoming_kinetic_W=0
+door t=102.01 cell=89 u=-1.31128 pressure_du=-0.0492294 transport_du=0.049229 incoming_kinetic_W=0
+door t=103.01 cell=89 u=-1.31132 pressure_du=-0.0492325 transport_du=0.0492321 incoming_kinetic_W=0
+door t=104.01 cell=143 u=-1.31136 pressure_du=-0.0492353 transport_du=0.0492349 incoming_kinetic_W=0
+door t=105.01 cell=143 u=-1.3114 pressure_du=-0.0492379 transport_du=0.0492376 incoming_kinetic_W=0
+door t=106.01 cell=143 u=-1.31143 pressure_du=-0.0492404 transport_du=0.0492401 incoming_kinetic_W=0
+door t=107.01 cell=143 u=-1.31147 pressure_du=-0.0492426 transport_du=0.0492423 incoming_kinetic_W=0
+door t=108.01 cell=143 u=-1.3115 pressure_du=-0.0492447 transport_du=0.0492444 incoming_kinetic_W=0
+door t=109.01 cell=143 u=-1.31152 pressure_du=-0.0492466 transport_du=0.0492464 incoming_kinetic_W=0
+door t=110.01 cell=143 u=-1.31155 pressure_du=-0.0492484 transport_du=0.0492482 incoming_kinetic_W=0
+door t=111.01 cell=143 u=-1.31157 pressure_du=-0.0492501 transport_du=0.0492499 incoming_kinetic_W=0
+door t=112.01 cell=143 u=-1.31159 pressure_du=-0.0492516 transport_du=0.0492514 incoming_kinetic_W=0
+door t=113.01 cell=143 u=-1.31161 pressure_du=-0.049253 transport_du=0.0492528 incoming_kinetic_W=0
+door t=114.01 cell=143 u=-1.31163 pressure_du=-0.0492543 transport_du=0.0492541 incoming_kinetic_W=0
+door t=115.01 cell=89 u=-1.31165 pressure_du=-0.0492555 transport_du=0.0492553 incoming_kinetic_W=0
+door t=116.01 cell=143 u=-1.31166 pressure_du=-0.0492566 transport_du=0.0492564 incoming_kinetic_W=0
+door t=117.01 cell=143 u=-1.31168 pressure_du=-0.0492576 transport_du=0.0492575 incoming_kinetic_W=0
+door t=118.01 cell=143 u=-1.31169 pressure_du=-0.0492585 transport_du=0.0492584 incoming_kinetic_W=0
+door t=119.01 cell=143 u=-1.3117 pressure_du=-0.0492594 transport_du=0.0492593 incoming_kinetic_W=0
+room steps=12000 max_div_error=2.00888e-10 CFL=0.244261 peak_w=4.47684 jet_u=1.68117 jet_delta_K=136.964 mass_residual_kg=2.55795e-13 energy_residual_J=1.77287e-05
+	Command being timed: "nice -n 19 results/phase2/mix/room room mix"
+	User time (seconds): 38.75
+	System time (seconds): 1.00
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:40.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8068
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 174777
+	Voluntary context switches: 1
+	Involuntary context switches: 1149
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 14200
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+completed

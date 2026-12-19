@@ -1,0 +1,30 @@
+{
+  "FDS": {
+    "flow_sign_interpolations_m": [
+      0.9574890715229446
+    ],
+    "positive_strip_heat_centroid_m": 1.5893674373896665,
+    "positive_strip_mass_centroid_m": 1.5714369401855315,
+    "top_strip_net_heat_share": 0.2471722205229545,
+    "upper_half_inventory_kJ": 1191.1144874118272,
+    "lower_half_inventory_kJ": 772.6812797646082,
+    "upper_quarter_C": 161.4372056701717,
+    "lower_quarter_C": 80.41825490803878,
+    "largest_layer_energy_residual_kW": 7.1124340560772525
+  },
+  "baseline": {
+    "flow_sign_interpolations_m": [
+      1.0906061820204658,
+      1.1217316304516565,
+      1.3428262005306784
+    ],
+    "positive_strip_heat_centroid_m": 1.801521272961404,
+    "positive_strip_mass_centroid_m": 1.73667589079878,
+    "top_strip_net_heat_share": 0.6738613586364453,
+    "upper_half_inventory_kJ": 1167.8186451158817,
+    "lower_half_inventory_kJ": 152.9909756664034,
+    "upper_quarter_C": 197.54929831823742,
+    "lower_quarter_C": 33.141825957619936,
+    "largest_layer_energy_residual_kW": 5.437337524671904e-10
+  }
+}

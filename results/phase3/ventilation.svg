@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="760" viewBox="0 0 840 760" font-family="sans-serif" fill="#16344a"><rect width="840" height="760" fill="white"/>
+<text x="34" y="35" font-size="21" font-weight="bold">Doorway exchange and room heating</text>
+<text x="34" y="60" font-size="14">20 cm grid · 5 s averages · positive velocity points out of the room</text>
+<text x="36" y="91" fill="#133f5c" font-size="15" font-weight="bold">FDS · tighter pressure</text>
+<text x="237" y="91" fill="#b34417" font-size="15" font-weight="bold">Baseline</text>
+<text x="438" y="91" fill="#8055ab" font-size="15" font-weight="bold">Reservoir</text>
+<text x="639" y="91" fill="#00836d" font-size="15" font-weight="bold">Mixing</text>
+<text x="34" y="127" font-weight="bold" font-size="14">Total incoming mass (kg/s)</text>
+<path d="M75 278.0h720" stroke="#d4e0e6"/><text x="65" y="282.0" text-anchor="end" font-size="12">0</text>
+<path d="M75 243.5h720" stroke="#d4e0e6"/><text x="65" y="247.5" text-anchor="end" font-size="12">0.3</text>
+<path d="M75 209.0h720" stroke="#d4e0e6"/><text x="65" y="213.0" text-anchor="end" font-size="12">0.6</text>
+<path d="M75 174.5h720" stroke="#d4e0e6"/><text x="65" y="178.5" text-anchor="end" font-size="12">0.9</text>
+<path d="M75 140.0h720" stroke="#d4e0e6"/><text x="65" y="144.0" text-anchor="end" font-size="12">1.2</text>
+<text x="75" y="296" font-size="12" text-anchor="middle">0</text>
+<text x="195" y="296" font-size="12" text-anchor="middle">20</text>
+<text x="315" y="296" font-size="12" text-anchor="middle">40</text>
+<text x="435" y="296" font-size="12" text-anchor="middle">60</text>
+<text x="555" y="296" font-size="12" text-anchor="middle">80</text>
+<text x="675" y="296" font-size="12" text-anchor="middle">100</text>
+<text x="795" y="296" font-size="12" text-anchor="middle">120</text>
+<polyline points="90,275.31 120,260.70 150,234.66 180,222.36 210,213.05 240,208.49 270,203.31 300,194.01 330,191.81 360,194.39 390,189.89 420,192.15 450,191.64 480,190.16 510,193.20 540,191.26 570,189.69 600,190.41 630,193.36 660,193.86 690,190.19 720,190.79 750,190.79 780,191.77" stroke="#133f5c" stroke-width="2.7" fill="none"/>
+<polyline points="90,277.93 120,263.55 150,232.50 180,214.11 210,205.08 240,199.28 270,196.67 300,195.76 330,195.08 360,194.45 390,194.10 420,194.02 450,194.13 480,194.26 510,194.21 540,194.18 570,194.13 600,194.08 630,194.06 660,194.07 690,194.09 720,194.14 750,194.17 780,194.14" stroke="#b34417" stroke-width="2.7" fill="none"/>
+<polyline points="90,277.93 120,263.24 150,230.31 180,211.18 210,201.50 240,194.15 270,188.45 300,183.43 330,179.56 360,177.65 390,176.89 420,176.61 450,176.38 480,176.74 510,177.47 540,177.84 570,177.78 600,177.66 630,177.47 660,177.41 690,177.45 720,177.45 750,177.47 780,177.68" stroke="#8055ab" stroke-width="2.7" fill="none"/>
+<polyline points="90,278.00 120,251.18 150,218.84 180,200.33 210,192.33 240,187.40 270,184.57 300,182.79 330,181.58 360,180.69 390,180.09 420,179.68 450,179.40 480,179.20 510,179.06 540,178.96 570,178.89 600,178.85 630,178.81 660,178.79 690,178.77 720,178.76 750,178.75 780,178.75" stroke="#00836d" stroke-width="2.7" fill="none"/>
+<text x="34" y="329" font-weight="bold" font-size="14">Room mean (°C)</text>
+<path d="M75 480.0h720" stroke="#d4e0e6"/><text x="65" y="484.0" text-anchor="end" font-size="12">0</text>
+<path d="M75 445.5h720" stroke="#d4e0e6"/><text x="65" y="449.5" text-anchor="end" font-size="12">40</text>
+<path d="M75 411.0h720" stroke="#d4e0e6"/><text x="65" y="415.0" text-anchor="end" font-size="12">80</text>
+<path d="M75 376.5h720" stroke="#d4e0e6"/><text x="65" y="380.5" text-anchor="end" font-size="12">120</text>
+<path d="M75 342.0h720" stroke="#d4e0e6"/><text x="65" y="346.0" text-anchor="end" font-size="12">160</text>
+<text x="75" y="498" font-size="12" text-anchor="middle">0</text>
+<text x="195" y="498" font-size="12" text-anchor="middle">20</text>
+<text x="315" y="498" font-size="12" text-anchor="middle">40</text>
+<text x="435" y="498" font-size="12" text-anchor="middle">60</text>
+<text x="555" y="498" font-size="12" text-anchor="middle">80</text>
+<text x="675" y="498" font-size="12" text-anchor="middle">100</text>
+<text x="795" y="498" font-size="12" text-anchor="middle">120</text>
+<polyline points="90,453.94 120,435.67 150,419.18 180,404.76 210,391.86 240,382.49 270,375.35 300,369.93 330,367.66 360,365.95 390,365.45 420,365.49 450,365.38 480,365.70 510,365.84 540,365.34 570,365.77 600,366.76 630,366.22 660,366.09 690,365.41 720,365.27 750,365.87 780,366.38" stroke="#133f5c" stroke-width="2.7" fill="none"/>
+<polyline points="90,452.48 120,432.13 150,415.19 180,404.57 210,399.12 240,396.91 270,395.88 300,395.22 330,394.78 360,394.46 390,394.18 420,393.95 450,393.74 480,393.59 510,393.53 540,393.50 570,393.50 600,393.48 630,393.47 660,393.45 690,393.43 720,393.41 750,393.41 780,393.43" stroke="#b34417" stroke-width="2.7" fill="none"/>
+<polyline points="90,452.48 120,432.14 150,415.32 180,405.27 210,401.02 240,400.05 270,400.56 300,401.08 330,401.18 360,400.68 390,399.96 420,399.51 450,399.29 480,399.24 510,399.24 540,399.27 570,399.41 600,399.57 630,399.68 660,399.72 690,399.71 720,399.65 750,399.61 780,399.53" stroke="#8055ab" stroke-width="2.7" fill="none"/>
+<polyline points="90,452.90 120,434.14 150,419.30 180,409.85 210,404.15 240,400.73 270,398.71 300,397.51 330,396.78 360,396.32 390,396.01 420,395.80 450,395.65 480,395.54 510,395.46 540,395.40 570,395.36 600,395.33 630,395.31 660,395.30 690,395.29 720,395.29 750,395.28 780,395.28" stroke="#00836d" stroke-width="2.7" fill="none"/>
+<text x="34" y="531" font-weight="bold" font-size="14">Velocity at 1 m, inside door (m/s)</text>
+<path d="M75 682.0h720" stroke="#d4e0e6"/><text x="65" y="686.0" text-anchor="end" font-size="12">-1</text>
+<path d="M75 647.5h720" stroke="#d4e0e6"/><text x="65" y="651.5" text-anchor="end" font-size="12">-0.25</text>
+<path d="M75 613.0h720" stroke="#d4e0e6"/><text x="65" y="617.0" text-anchor="end" font-size="12">0.5</text>
+<path d="M75 578.5h720" stroke="#d4e0e6"/><text x="65" y="582.5" text-anchor="end" font-size="12">1.25</text>
+<path d="M75 544.0h720" stroke="#d4e0e6"/><text x="65" y="548.0" text-anchor="end" font-size="12">2</text>
+<path d="M75 636.0h720" stroke="#637480" stroke-dasharray="4 4"/>
+<text x="75" y="700" font-size="12" text-anchor="middle">0</text>
+<text x="195" y="700" font-size="12" text-anchor="middle">20</text>
+<text x="315" y="700" font-size="12" text-anchor="middle">40</text>
+<text x="435" y="700" font-size="12" text-anchor="middle">60</text>
+<text x="555" y="700" font-size="12" text-anchor="middle">80</text>
+<text x="675" y="700" font-size="12" text-anchor="middle">100</text>
+<text x="795" y="700" font-size="12" text-anchor="middle">120</text>
+<polyline points="90,623.95 120,609.94 150,603.73 180,604.87 210,614.02 240,602.38 270,603.62 300,597.72 330,596.33 360,596.27 390,615.76 420,608.60 450,596.72 480,598.37 510,601.72 540,597.03 570,598.93 600,604.58 630,600.62 660,601.64 690,595.26 720,602.34 750,601.15 780,603.34" stroke="#133f5c" stroke-width="2.7" fill="none"/>
+<polyline points="90,630.95 120,639.94 150,647.26 180,650.94 210,652.70 240,653.32 270,653.39 300,652.97 330,652.48 360,652.22 390,652.02 420,651.91 450,651.85 480,651.81 510,651.82 540,651.78 570,651.76 600,651.73 630,651.72 660,651.72 690,651.72 720,651.72 750,651.72 780,651.73" stroke="#b34417" stroke-width="2.7" fill="none"/>
+<polyline points="90,630.95 120,639.87 150,647.78 180,651.93 210,654.64 240,655.99 270,656.21 300,655.32 330,654.37 360,653.60 390,652.86 420,652.67 450,652.76 480,653.03 510,653.20 540,653.41 570,653.68 600,653.86 630,653.89 660,653.83 690,653.64 720,653.51 750,653.48 780,653.43" stroke="#8055ab" stroke-width="2.7" fill="none"/>
+<polyline points="90,630.99 120,640.46 150,646.00 180,649.22 210,650.25 240,650.76 270,650.91 300,650.91 330,650.84 360,650.68 390,650.57 420,650.49 450,650.45 480,650.42 510,650.40 540,650.40 570,650.39 600,650.39 630,650.39 660,650.39 690,650.39 720,650.39 750,650.39 780,650.39" stroke="#00836d" stroke-width="2.7" fill="none"/>
+<text x="434" y="738" text-anchor="middle" font-size="14">Time (s)</text></svg>

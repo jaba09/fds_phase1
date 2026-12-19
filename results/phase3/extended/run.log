@@ -1,0 +1,36 @@
+claude: 1 windows (created Wed Dec  9 18:59:13 2026)
+fds-research-agent: 1 windows (created Fri Dec 18 12:32:47 2026)
+gri30: 1 windows (created Sun Nov 15 13:40:02 2026)
+gri30_moe: 1 windows (created Thu Nov 19 15:32:37 2026)
+pc_moe_nox: 1 windows (created Wed Dec  9 13:32:16 2026)
+vent-120: 1 windows (created Sat Dec 19 15:37:51 2026)
+    PID COMMAND          NI %CPU
+3630587 python           19  191
+3630588 python           19  191
+3630593 python           19  191
+3630594 python           19  191
+3630589 python           19  189
+3630590 python           19  189
+3630592 python           19  189
+3630591 python           19  189
+3685422 ps                0  100
+3630070 2.1.319           0  0.8
+2357773 2.1.319           0  0.4
+Sat Dec 19 14:37:51 UTC 2026
+ 15:37:51 up 39 days, 20:43,  2 users,  load average: 15.98, 15.96, 15.89
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        24Gi       4.2Gi       342Mi        35Gi        38Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   62G   35G  64% /
+16  0      0 4393108 719100 36062084    0    0     0     0 16636 1631 98  1  2  0  0  0
+{
+  "status": "completed",
+  "returncode": 0,
+  "elapsed_wall_s": 261.24078657338396,
+  "requested_threads": 1,
+  "allocated_thread_hours_estimate": 0.07256688515927333,
+  "executable": "/home/ubuntu/FDS/FDS-6.11.2_SMV-6.11.3/bin/fds",
+  "input": "vent_120.fds"
+}
+completed

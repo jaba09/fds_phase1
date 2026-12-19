@@ -1,0 +1,8 @@
+{
+  "shared_columns": 117,
+  "samples": 3308,
+  "max_layer_sum_errors": {
+    "temp": 6.9166666776254715e-06,
+    "mass": 7.999999986907369e-07
+  }
+}

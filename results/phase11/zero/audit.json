@@ -1,0 +1,18 @@
+{
+  "soot": {
+    "injected_kg": 0.0,
+    "stored_kg": 0.0,
+    "exported_kg": 0.0,
+    "peak_balance_error_kg": 0.0,
+    "peak_fraction": 0.0
+  },
+  "CO": {
+    "injected_kg": 0.0,
+    "stored_kg": 0.0,
+    "exported_kg": 0.0,
+    "peak_balance_error_kg": 0.0,
+    "peak_fraction": 0.0
+  },
+  "peak_sum": 0.0,
+  "peak_departure_from_2to1": 0.0
+}

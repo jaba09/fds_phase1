@@ -1,0 +1,134 @@
+
+ Starting FDS ...
+
+ MPI Process      0 started on sim1
+
+ Reading FDS input file ...
+
+
+ Fire Dynamics Simulator
+
+ Current Date     : December 18, 2026  17:42:17
+ Revision         : FDS-6.11.2-0-g8e4c2c4-release
+ Revision Date    : Sat Nov 14 05:25:02 2026 -0500
+ Compiler         : Intel(R) Fortran Compiler for applications running on Intel(R) 64, Version 2026.1.1 Build 20260724
+ Compilation Date : Nov 14, 2026 11:25:22
+
+ Number of MPI Processes:  1
+
+ MPI version: 4.1
+ MPI library version: Intel(R) MPI Library 2021.18.1 for Linux* OS
+
+ Hypre library version: v3.0.0
+ Sundials library version: v7.5.0
+
+ Job TITLE        : ISO sized idealized transport benchmark
+ Job ID string    : iso_heat_100kw_100mm_door
+
+ Time Step:       1, Simulation Time:   0.08926 s
+ Time Step:       2, Simulation Time:   0.17851 s
+ Time Step:       3, Simulation Time:   0.26777 s
+ Time Step:       4, Simulation Time:   0.35702 s
+ Time Step:       5, Simulation Time:   0.44628 s
+ Time Step:       6, Simulation Time:   0.49633 s
+ Time Step:       7, Simulation Time:   0.53719 s
+ Time Step:       8, Simulation Time:   0.57336 s
+ Time Step:       9, Simulation Time:   0.60953 s
+ Time Step:      10, Simulation Time:   0.63757 s
+ Time Step:      20, Simulation Time:   0.80705 s
+ Time Step:      30, Simulation Time:   0.93429 s
+ Time Step:      40, Simulation Time:   1.04410 s
+ Time Step:      50, Simulation Time:   1.13537 s
+ Time Step:      60, Simulation Time:   1.22184 s
+ Time Step:      70, Simulation Time:   1.30831 s
+ Time Step:      80, Simulation Time:   1.40255 s
+ Time Step:      90, Simulation Time:   1.50052 s
+ Time Step:     100, Simulation Time:   1.61362 s
+ Time Step:     200, Simulation Time:   2.77142 s
+ Time Step:     300, Simulation Time:   3.89547 s
+ Time Step:     400, Simulation Time:   5.06266 s
+ Time Step:     500, Simulation Time:   6.30723 s
+ Time Step:     600, Simulation Time:   7.51816 s
+ Time Step:     700, Simulation Time:   8.69182 s
+ Time Step:     800, Simulation Time:   9.79894 s
+ Time Step:     900, Simulation Time:  11.00707 s
+ Time Step:    1000, Simulation Time:  12.13363 s
+ Time Step:    1100, Simulation Time:  13.32256 s
+ Time Step:    1200, Simulation Time:  14.63342 s
+ Time Step:    1300, Simulation Time:  15.88605 s
+ Time Step:    1400, Simulation Time:  17.30624 s
+ Time Step:    1500, Simulation Time:  18.52599 s
+ Time Step:    1600, Simulation Time:  19.86000 s
+ Time Step:    1700, Simulation Time:  21.26356 s
+ Time Step:    1800, Simulation Time:  22.61746 s
+ Time Step:    1900, Simulation Time:  24.05994 s
+ Time Step:    2000, Simulation Time:  25.46285 s
+ Time Step:    2100, Simulation Time:  26.90926 s
+ Time Step:    2200, Simulation Time:  28.25597 s
+ Time Step:    2300, Simulation Time:  29.70781 s
+ Time Step:    2400, Simulation Time:  31.13791 s
+ Time Step:    2500, Simulation Time:  32.61725 s
+ Time Step:    2600, Simulation Time:  34.06224 s
+ Time Step:    2700, Simulation Time:  35.43144 s
+ Time Step:    2800, Simulation Time:  36.85024 s
+ Time Step:    2900, Simulation Time:  38.27845 s
+ Time Step:    3000, Simulation Time:  39.66157 s
+ Time Step:    3100, Simulation Time:  41.08132 s
+ Time Step:    3200, Simulation Time:  42.52342 s
+ Time Step:    3300, Simulation Time:  43.87815 s
+ Time Step:    3400, Simulation Time:  45.33714 s
+ Time Step:    3500, Simulation Time:  46.73073 s
+ Time Step:    3600, Simulation Time:  48.18815 s
+ Time Step:    3700, Simulation Time:  49.62473 s
+ Time Step:    3800, Simulation Time:  51.05790 s
+ Time Step:    3900, Simulation Time:  52.45500 s
+ Time Step:    4000, Simulation Time:  53.89077 s
+ Time Step:    4100, Simulation Time:  55.30548 s
+ Time Step:    4200, Simulation Time:  56.77368 s
+ Time Step:    4300, Simulation Time:  58.15313 s
+ Time Step:    4400, Simulation Time:  59.58278 s
+ Time Step:    4500, Simulation Time:  60.98173 s
+ Time Step:    4600, Simulation Time:  62.39978 s
+ Time Step:    4700, Simulation Time:  63.78837 s
+ Time Step:    4800, Simulation Time:  65.22303 s
+ Time Step:    4900, Simulation Time:  66.63718 s
+ Time Step:    5000, Simulation Time:  68.11659 s
+ Time Step:    5100, Simulation Time:  69.56833 s
+ Time Step:    5200, Simulation Time:  70.98089 s
+ Time Step:    5300, Simulation Time:  72.44140 s
+ Time Step:    5400, Simulation Time:  73.85162 s
+ Time Step:    5500, Simulation Time:  75.24030 s
+ Time Step:    5600, Simulation Time:  76.62644 s
+ Time Step:    5700, Simulation Time:  78.03715 s
+ Time Step:    5800, Simulation Time:  79.50661 s
+ Time Step:    5900, Simulation Time:  80.93946 s
+ Time Step:    6000, Simulation Time:  82.36508 s
+ Time Step:    6100, Simulation Time:  83.79250 s
+ Time Step:    6200, Simulation Time:  85.21419 s
+ Time Step:    6300, Simulation Time:  86.54395 s
+ Time Step:    6400, Simulation Time:  87.96327 s
+ Time Step:    6500, Simulation Time:  89.40088 s
+ Time Step:    6600, Simulation Time:  90.82717 s
+ Time Step:    6700, Simulation Time:  92.27742 s
+ Time Step:    6800, Simulation Time:  93.68527 s
+ Time Step:    6900, Simulation Time:  95.14173 s
+ Time Step:    7000, Simulation Time:  96.60811 s
+ Time Step:    7100, Simulation Time:  98.06232 s
+ Time Step:    7200, Simulation Time:  99.46366 s
+ Time Step:    7300, Simulation Time: 100.80973 s
+ Time Step:    7400, Simulation Time: 102.25315 s
+ Time Step:    7500, Simulation Time: 103.71751 s
+ Time Step:    7600, Simulation Time: 105.12661 s
+ Time Step:    7700, Simulation Time: 106.54764 s
+ Time Step:    7800, Simulation Time: 107.98763 s
+ Time Step:    7900, Simulation Time: 109.40226 s
+ Time Step:    8000, Simulation Time: 110.79377 s
+ Time Step:    8100, Simulation Time: 112.21586 s
+ Time Step:    8200, Simulation Time: 113.69432 s
+ Time Step:    8300, Simulation Time: 115.06679 s
+ Time Step:    8400, Simulation Time: 116.51572 s
+ Time Step:    8500, Simulation Time: 117.91785 s
+ Time Step:    8600, Simulation Time: 119.28623 s
+ Time Step:    8651, Simulation Time: 120.00000 s
+
+STOP: FDS completed successfully (CHID: iso_heat_100kw_100mm_door)

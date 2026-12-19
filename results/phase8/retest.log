@@ -1,0 +1,25 @@
+test_dense_startup (test_analysis.Analysis.test_dense_startup) ... ok
+test_interpolation (test_analysis.Analysis.test_interpolation) ... ok
+test_irregular_intervals (test_analysis.Analysis.test_irregular_intervals) ... ok
+test_room_and_smoke_overlap (test_analysis.Analysis.test_room_and_smoke_overlap) ... ok
+test_smoke (test_analysis.Analysis.test_smoke) ... ok
+test_case (test_cases.Tests.test_case) ... ok
+test_scalar (test_cases.Tests.test_scalar) ... ok
+test_enthalpy_reference_moves_with_mass (test_layers.LayerTests.test_enthalpy_reference_moves_with_mass) ... ok
+test_face_partition (test_layers.LayerTests.test_face_partition) ... ok
+test_one_second_balance (test_layers.LayerTests.test_one_second_balance) ... ok
+test_balances (test_nested_energy.Nested.test_balances) ... ok
+test_devices (test_nested_energy.Nested.test_devices) ... ok
+test_faults (test_nested_energy.Nested.test_faults) ... ok
+test_partition (test_nested_energy.Nested.test_partition) ... ok
+test_bins (test_phase2.WindowTests.test_bins) ... ok
+test_coverage (test_phase2.WindowTests.test_coverage) ... ok
+test_linear (test_phase2.WindowTests.test_linear) ... ok
+test_archived_pilots (test_vent.VentTests.test_archived_pilots) ... ok
+test_bidirectional (test_vent.VentTests.test_bidirectional) ... ok
+test_interpolate (test_vent.VentTests.test_interpolate) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.242s
+
+OK

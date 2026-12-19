@@ -1,0 +1,41 @@
+claude: 1 windows (created Wed Dec  9 18:59:13 2026)
+fds-research-agent: 1 windows (created Fri Dec 18 12:32:47 2026)
+gri30: 1 windows (created Sun Nov 15 13:40:02 2026)
+gri30_moe: 1 windows (created Thu Nov 19 15:32:37 2026)
+pc_moe_nox: 1 windows (created Wed Dec  9 13:32:16 2026)
+tracer-pulse: 1 windows (created Sat Dec 19 18:45:54 2026)
+    PID COMMAND          NI %CPU
+3630587 python           19  192
+3630594 python           19  192
+3630593 python           19  192
+3630588 python           19  191
+3630589 python           19  190
+3630590 python           19  190
+3630592 python           19  190
+3630591 python           19  190
+3630070 2.1.319           0  0.8
+2357773 2.1.319           0  0.4
+3556192 codex             0  0.2
+1028640 agy               0  0.2
+ 539019 agy               0  0.2
+3557666 codex             0  0.2
+2357757 claude            0  0.1
+Sat Dec 19 17:45:54 UTC 2026
+ 18:45:54 up 39 days, 23:51,  2 users,  load average: 15.53, 15.74, 15.75
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        24Gi       4.1Gi       342Mi        35Gi        38Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   62G   35G  64% /
+16  0      0 4330428 719360 36126264    0    0     0     0 16549 1510 98  0  2  0  0  0
+door t=5.01 cell=1169 u=-0.0957236 pressure_du=-0.00396111 transport_du=0.000846486 incoming_kinetic_W=0
+door t=6.01 cell=1169 u=-0.281619 pressure_du=-0.00223947 transport_du=0.00225581 incoming_kinetic_W=0
+door t=7.01 cell=1439 u=-0.194417 pressure_du=0.000218988 transport_du=0.00102088 incoming_kinetic_W=0
+door t=8.01 cell=1169 u=-0.138095 pressure_du=-0.000435119 transport_du=0.000544506 incoming_kinetic_W=0
+door t=9.01 cell=737 u=-0.205663 pressure_du=-0.00242546 transport_du=0.00158861 incoming_kinetic_W=0
+pilot steps=1000 max_div_error=1.89333e-10 CFL=0.259451 peak_w=5.02474 jet_u=1.76138 jet_delta_K=127.949 mass_residual_kg=3.37508e-13 energy_residual_J=-5.86035e-07
+
+real	0m4.333s
+user	0m4.122s
+sys	0m0.086s
+completed

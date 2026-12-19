@@ -1,0 +1,36 @@
+claude: 1 windows (created Wed Dec  9 18:59:13 2026)
+fds-research-agent: 1 windows (created Fri Dec 18 12:32:47 2026)
+gri30: 1 windows (created Sun Nov 15 13:40:02 2026)
+gri30_moe: 1 windows (created Thu Nov 19 15:32:37 2026)
+pc_moe_nox: 1 windows (created Wed Dec  9 13:32:16 2026)
+plume-half: 1 windows (created Sat Dec 19 16:27:13 2026)
+    PID COMMAND          NI %CPU
+3630587 python           19  191
+3630593 python           19  191
+3630594 python           19  191
+3630588 python           19  191
+3630589 python           19  189
+3630590 python           19  189
+3630592 python           19  189
+3630591 python           19  189
+3630070 2.1.319           0  0.8
+2357773 2.1.319           0  0.4
+1028640 agy               0  0.2
+ 539019 agy               0  0.2
+3556192 codex             0  0.2
+3557666 codex             0  0.2
+2357757 claude            0  0.1
+Sat Dec 19 15:27:13 UTC 2026
+ 16:27:13 up 39 days, 21:32,  2 users,  load average: 15.97, 15.95, 15.99
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        24Gi       4.1Gi       342Mi        35Gi        38Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   62G   35G  64% /
+16  0      0 4321192 719244 36130392    0    0     0     0 16452 1128 97  0  2  0  0  0
+jet steps=600 max_div_error=1.89924e-10 CFL=0.129172 peak_w=5.0075 jet_u=1.75403 jet_delta_K=102.33 mass_residual_kg=2.98428e-13 energy_residual_J=-4.54544e-07
+
+real	0m2.523s
+user	0m2.443s
+sys	0m0.060s
+completed

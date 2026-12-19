@@ -1,0 +1,41 @@
+{
+  "passed": false,
+  "checks": {
+    "completed": true,
+    "no_warnings": true,
+    "units": true,
+    "duration": true,
+    "global_startup": true,
+    "source_history": true,
+    "discrete_energy": true,
+    "continuous_energy": false,
+    "global_energy_screen": false,
+    "heat_only": true,
+    "room": true
+  },
+  "wall_s": 4.634089041966945,
+  "source_kJ": 256.40399459383156,
+  "target_kJ": 250.0,
+  "discrete_target_kJ": 256.40275384528945,
+  "source_error_fraction": 0.025615978375326254,
+  "max_ramp_error_fraction": 9.798999999988123e-05,
+  "max_source_error_fraction": 6.999996154632981e-05,
+  "domain_Q_COND_kJ": 256.4039955562,
+  "domain_minus_source_kJ": 9.623684604775917e-07,
+  "domain_Q_CONV_kJ": 3.613879877115835,
+  "domain_Q_TOTAL_kJ": 260.01787587714693,
+  "domain_Q_ENTH_kJ": 246.397167090808,
+  "total_minus_storage_kJ": 13.620708786338923,
+  "residual_fraction_of_source": 0.05312206156505256,
+  "final_room_C": 32.112916,
+  "samples": 13,
+  "diagnostic_only": true,
+  "comparison": {
+    "T_room_mean": {
+      "unit": "C",
+      "bias": 1.5532831805395313,
+      "mae": 1.5532831805395313,
+      "rmse": 1.7192788036043398
+    }
+  }
+}

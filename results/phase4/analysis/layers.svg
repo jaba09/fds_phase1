@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="530" viewBox="0 0 990 530" font-family="DejaVu Sans,sans-serif" fill="#14344a"><rect width="990" height="530" fill="white"/>
+<text x="32" y="38" text-anchor="start" font-size="24" font-weight="700" fill="#14344a">Where the heat leaves the room</text>
+<text x="32" y="65" text-anchor="start" font-size="14" font-weight="400" fill="#14344a">90–120 s averages  ·  20 cm layers  ·  Positive flow points out of the room</text>
+<text x="32" y="96" text-anchor="start" font-size="15" font-weight="700" fill="#006c73">FDS · tighter pressure</text>
+<text x="297" y="96" text-anchor="start" font-size="15" font-weight="700" fill="#c44c16">Prototype · baseline</text>
+<text x="68" y="130" text-anchor="start" font-size="15" font-weight="700" fill="#14344a">Layer temperature (°C)</text>
+<path d="M68 438.0h244" stroke="#dbe4e6"/>
+<text x="61" y="442.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">0.0</text>
+<path d="M68 390.0h244" stroke="#dbe4e6"/>
+<text x="61" y="394.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">0.4</text>
+<path d="M68 342.0h244" stroke="#dbe4e6"/>
+<text x="61" y="346.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">0.8</text>
+<path d="M68 294.0h244" stroke="#dbe4e6"/>
+<text x="61" y="298.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">1.2</text>
+<path d="M68 246.0h244" stroke="#dbe4e6"/>
+<text x="61" y="250.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">1.6</text>
+<path d="M68 198.0h244" stroke="#dbe4e6"/>
+<text x="61" y="202.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">2.0</text>
+<path d="M68 149.99999999999994h244" stroke="#dbe4e6"/>
+<text x="61" y="153.99999999999994" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">2.4</text>
+<text x="68.0" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">0</text>
+<text x="129.0" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">60</text>
+<text x="190.0" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">120</text>
+<text x="251.0" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">180</text>
+<text x="312.0" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">240</text>
+<path d="M68.0 150.0V438" stroke="#7f9ba2"/>
+<polyline points="142.28,426.00 143.88,402.00 163.11,378.00 187.44,354.00 205.50,330.00 216.17,306.00 222.14,282.00 225.56,258.00 227.83,234.00 229.76,210.00 231.99,186.00 234.64,162.00" stroke="#006c73" stroke-width="2.5" fill="none"/>
+<circle cx="142.2813328521601" cy="426.0" r="3.5" fill="#006c73"/>
+<circle cx="143.8806658850418" cy="402.0" r="3.5" fill="#006c73"/>
+<circle cx="163.11367873231643" cy="378.0" r="3.5" fill="#006c73"/>
+<circle cx="187.44147931877643" cy="354.0" r="3.5" fill="#006c73"/>
+<circle cx="205.5036163776986" cy="330.0" r="3.5" fill="#006c73"/>
+<circle cx="216.16750910794505" cy="306.0" r="3.5" fill="#006c73"/>
+<circle cx="222.14203968239823" cy="282.0" r="3.5" fill="#006c73"/>
+<circle cx="225.56181703706267" cy="258.0" r="3.5" fill="#006c73"/>
+<circle cx="227.8342354423061" cy="234.0" r="3.5" fill="#006c73"/>
+<circle cx="229.7577838448007" cy="210.0" r="3.5" fill="#006c73"/>
+<circle cx="231.99036919497277" cy="186.0" r="3.5" fill="#006c73"/>
+<circle cx="234.63532425425015" cy="162.0" r="3.5" fill="#006c73"/>
+<polyline points="103.36,426.00 101.39,402.00 100.33,378.00 102.14,354.00 109.96,330.00 121.86,306.00 143.51,282.00 205.12,258.00 246.26,234.00 262.22,210.00 266.28,186.00 278.03,162.00" stroke="#c44c16" stroke-width="2.5" fill="none"/>
+<circle cx="103.35932728552137" cy="426.0" r="3.5" fill="#c44c16"/>
+<circle cx="101.39009977669606" cy="402.0" r="3.5" fill="#c44c16"/>
+<circle cx="100.33314210852336" cy="378.0" r="3.5" fill="#c44c16"/>
+<circle cx="102.1449202078849" cy="354.0" r="3.5" fill="#c44c16"/>
+<circle cx="109.96394369632782" cy="330.0" r="3.5" fill="#c44c16"/>
+<circle cx="121.85768508925744" cy="306.0" r="3.5" fill="#c44c16"/>
+<circle cx="143.51048425196598" cy="282.0" r="3.5" fill="#c44c16"/>
+<circle cx="205.1186984524064" cy="258.0" r="3.5" fill="#c44c16"/>
+<circle cx="246.2609837671844" cy="234.0" r="3.5" fill="#c44c16"/>
+<circle cx="262.219012640634" cy="210.0" r="3.5" fill="#c44c16"/>
+<circle cx="266.2787180401739" cy="186.0" r="3.5" fill="#c44c16"/>
+<circle cx="278.0276291898162" cy="162.0" r="3.5" fill="#c44c16"/>
+<text x="379" y="130" text-anchor="start" font-size="15" font-weight="700" fill="#14344a">Door mass flow (kg/s)</text>
+<path d="M379 438.0h244" stroke="#dbe4e6"/>
+<text x="372" y="442.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">0.0</text>
+<path d="M379 390.0h244" stroke="#dbe4e6"/>
+<text x="372" y="394.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">0.4</text>
+<path d="M379 342.0h244" stroke="#dbe4e6"/>
+<text x="372" y="346.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">0.8</text>
+<path d="M379 294.0h244" stroke="#dbe4e6"/>
+<text x="372" y="298.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">1.2</text>
+<path d="M379 246.0h244" stroke="#dbe4e6"/>
+<text x="372" y="250.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">1.6</text>
+<path d="M379 198.0h244" stroke="#dbe4e6"/>
+<text x="372" y="202.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">2.0</text>
+<text x="379.0" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">-0.4</text>
+<text x="440.0" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">-0.2</text>
+<text x="501.0" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">0</text>
+<text x="562.0" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">0.2</text>
+<text x="623.0" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">0.4</text>
+<path d="M501.0 198V438" stroke="#7f9ba2"/>
+<text x="501" y="168" text-anchor="middle" font-size="12" font-weight="400" fill="#14344a">Door top at 2 m</text>
+<polyline points="433.62,426.00 439.12,402.00 449.67,378.00 466.86,354.00 491.69,330.00 524.07,306.00 537.24,282.00 553.90,258.00 562.28,234.00 551.57,210.00" stroke="#006c73" stroke-width="2.5" fill="none"/>
+<circle cx="433.624188067456" cy="426.0" r="3.5" fill="#006c73"/>
+<circle cx="439.11572132287057" cy="402.0" r="3.5" fill="#006c73"/>
+<circle cx="449.6674014088351" cy="378.0" r="3.5" fill="#006c73"/>
+<circle cx="466.8583905801038" cy="354.0" r="3.5" fill="#006c73"/>
+<circle cx="491.6924371180324" cy="330.0" r="3.5" fill="#006c73"/>
+<circle cx="524.0727230937864" cy="306.0" r="3.5" fill="#006c73"/>
+<circle cx="537.2417203766711" cy="282.0" r="3.5" fill="#006c73"/>
+<circle cx="553.9025622187905" cy="258.0" r="3.5" fill="#006c73"/>
+<circle cx="562.2756865190073" cy="234.0" r="3.5" fill="#006c73"/>
+<circle cx="551.5719757246537" cy="210.0" r="3.5" fill="#006c73"/>
+<polyline points="455.21,426.00 463.92,402.00 451.73,378.00 476.66,354.00 454.39,330.00 503.30,306.00 482.16,282.00 570.15,258.00 534.77,234.00 617.74,210.00" stroke="#c44c16" stroke-width="2.5" fill="none"/>
+<circle cx="455.2109946613" cy="426.0" r="3.5" fill="#c44c16"/>
+<circle cx="463.91682780259003" cy="402.0" r="3.5" fill="#c44c16"/>
+<circle cx="451.7291944565774" cy="378.0" r="3.5" fill="#c44c16"/>
+<circle cx="476.65612639061703" cy="354.0" r="3.5" fill="#c44c16"/>
+<circle cx="454.39394130322046" cy="330.0" r="3.5" fill="#c44c16"/>
+<circle cx="503.2969288167895" cy="306.0" r="3.5" fill="#c44c16"/>
+<circle cx="482.1578907506013" cy="282.0" r="3.5" fill="#c44c16"/>
+<circle cx="570.1512640403998" cy="258.0" r="3.5" fill="#c44c16"/>
+<circle cx="534.7655689104523" cy="234.0" r="3.5" fill="#c44c16"/>
+<circle cx="617.7446657356702" cy="210.0" r="3.5" fill="#c44c16"/>
+<text x="690" y="130" text-anchor="start" font-size="15" font-weight="700" fill="#14344a">Door heat flow (kW)</text>
+<path d="M690 438.0h244" stroke="#dbe4e6"/>
+<text x="683" y="442.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">0.0</text>
+<path d="M690 390.0h244" stroke="#dbe4e6"/>
+<text x="683" y="394.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">0.4</text>
+<path d="M690 342.0h244" stroke="#dbe4e6"/>
+<text x="683" y="346.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">0.8</text>
+<path d="M690 294.0h244" stroke="#dbe4e6"/>
+<text x="683" y="298.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">1.2</text>
+<path d="M690 246.0h244" stroke="#dbe4e6"/>
+<text x="683" y="250.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">1.6</text>
+<path d="M690 198.0h244" stroke="#dbe4e6"/>
+<text x="683" y="202.0" text-anchor="end" font-size="11" font-weight="400" fill="#14344a">2.0</text>
+<text x="690.0" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">-20</text>
+<text x="738.8" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">0</text>
+<text x="787.6" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">20</text>
+<text x="836.4" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">40</text>
+<text x="885.2" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">60</text>
+<text x="934.0" y="459" text-anchor="middle" font-size="11" font-weight="400" fill="#14344a">80</text>
+<path d="M738.8 198V438" stroke="#7f9ba2"/>
+<text x="812" y="168" text-anchor="middle" font-size="12" font-weight="400" fill="#14344a">Door top at 2 m</text>
+<polyline points="738.67,426.00 738.19,402.00 736.61,378.00 735.18,354.00 738.38,330.00 758.92,306.00 775.73,282.00 796.25,258.00 807.94,234.00 796.81,210.00" stroke="#006c73" stroke-width="2.5" fill="none"/>
+<circle cx="738.6705125472776" cy="426.0" r="3.5" fill="#006c73"/>
+<circle cx="738.1913580900678" cy="402.0" r="3.5" fill="#006c73"/>
+<circle cx="736.6129710639525" cy="378.0" r="3.5" fill="#006c73"/>
+<circle cx="735.1841958660515" cy="354.0" r="3.5" fill="#006c73"/>
+<circle cx="738.3803723202427" cy="330.0" r="3.5" fill="#006c73"/>
+<circle cx="758.9208552600596" cy="306.0" r="3.5" fill="#006c73"/>
+<circle cx="775.7339464752474" cy="282.0" r="3.5" fill="#006c73"/>
+<circle cx="796.2496112392616" cy="258.0" r="3.5" fill="#006c73"/>
+<circle cx="807.9364833806835" cy="234.0" r="3.5" fill="#006c73"/>
+<circle cx="796.808570893937" cy="210.0" r="3.5" fill="#006c73"/>
+<polyline points="738.80,426.00 738.80,402.00 738.80,378.00 738.80,354.00 738.80,330.00 739.15,306.00 738.80,282.00 778.31,258.00 778.50,234.00 903.19,210.00" stroke="#c44c16" stroke-width="2.5" fill="none"/>
+<circle cx="738.8" cy="426.0" r="3.5" fill="#c44c16"/>
+<circle cx="738.8" cy="402.0" r="3.5" fill="#c44c16"/>
+<circle cx="738.8" cy="378.0" r="3.5" fill="#c44c16"/>
+<circle cx="738.8" cy="354.0" r="3.5" fill="#c44c16"/>
+<circle cx="738.8" cy="330.0" r="3.5" fill="#c44c16"/>
+<circle cx="739.1491845537222" cy="306.0" r="3.5" fill="#c44c16"/>
+<circle cx="738.8" cy="282.0" r="3.5" fill="#c44c16"/>
+<circle cx="778.3094944024589" cy="258.0" r="3.5" fill="#c44c16"/>
+<circle cx="778.5011601110174" cy="234.0" r="3.5" fill="#c44c16"/>
+<circle cx="903.1850021039252" cy="210.0" r="3.5" fill="#c44c16"/>
+<text x="32" y="491" text-anchor="start" font-size="13" font-weight="400" fill="#14344a">Vertical axes show height above the floor (m). Each door value integrates one full-width strip.</text>
+<text x="32" y="513" text-anchor="start" font-size="12" font-weight="400" fill="#14344a">FDS includes conduction in the reported heat flux. The prototype exports sensible heat by advection only.</text>
+</svg>

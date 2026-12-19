@@ -1,0 +1,6 @@
+a {'T_room_mean': 100.366, 'T_center_z2.2': 235.3634, 'U_door_z1': -0.3418}
+final [('in_kg', 77.3819946249), ('out_kg', 81.8651548795)]
+5cm RMS [('T_room_mean', 16.345), ('T_center_z2.2', 78.335), ('U_door_z1', 0.643)]
+half {'T_room_mean': 100.3665, 'T_center_z2.2': 235.3849, 'U_door_z1': -0.3468, 'cell09': -0.3792, 'cell11': -0.3144, 'face09': -0.6728, 'face11': 0.1018, 'axis21': 209.4905, 'axis23': 261.2793}
+final [('in_kg', 77.3964983273), ('out_kg', 81.8796338149), ('storage_J', 1320802.32403), ('export_J', 10629197.6759)]
+5cm RMS [('T_room_mean', 16.346), ('T_center_z2.2', 78.287), ('U_door_z1', 0.647)]

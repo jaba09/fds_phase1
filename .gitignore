@@ -17,3 +17,7 @@ __pycache__/
 *.o
 a.out
 /build/
+# Compiled verification programs
+/results/**/tracers
+/results/**/room_tracers
+/results/**/test

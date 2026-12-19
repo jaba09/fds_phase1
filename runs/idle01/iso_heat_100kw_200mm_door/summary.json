@@ -1,0 +1,124 @@
+{
+  "case": {
+    "chid": "iso_heat_100kw_200mm_door",
+    "dx_m": 0.2,
+    "nominal_kw": 100,
+    "duration_s": 120,
+    "source_mode": "convective_heat_only",
+    "roof": false,
+    "mesh_ijk": [
+      30,
+      20,
+      16
+    ],
+    "cells": 9600,
+    "room_cells": 2592,
+    "room_bounds": [
+      0,
+      3.6,
+      0,
+      2.4,
+      0,
+      2.4
+    ],
+    "domain_bounds": [
+      -0.8,
+      5.2,
+      -0.8,
+      3.2,
+      0.0,
+      3.2
+    ]
+  },
+  "samples": 481,
+  "final_time_s": 120.0,
+  "devices": {
+    "T_center_z0.3": {
+      "units": "C",
+      "min": 20.0,
+      "max": 568.0735,
+      "final": 94.727195
+    },
+    "U_door_z0.3": {
+      "units": "m/s",
+      "min": -1.567421,
+      "max": 0.33705332,
+      "final": -1.1119756
+    },
+    "T_center_z0.6": {
+      "units": "C",
+      "min": 19.999789,
+      "max": 345.75086,
+      "final": 124.81137
+    },
+    "U_door_z0.6": {
+      "units": "m/s",
+      "min": -1.29543,
+      "max": 0.53017831,
+      "final": -1.0739565
+    },
+    "T_center_z1": {
+      "units": "C",
+      "min": 19.999824,
+      "max": 250.56584,
+      "final": 128.45513
+    },
+    "U_door_z1": {
+      "units": "m/s",
+      "min": -0.41144274,
+      "max": 1.2679331,
+      "final": 0.58369883
+    },
+    "T_center_z1.4": {
+      "units": "C",
+      "min": 19.999775,
+      "max": 229.27138,
+      "final": 155.83198
+    },
+    "U_door_z1.4": {
+      "units": "m/s",
+      "min": 0.0021006631,
+      "max": 2.1145858,
+      "final": 1.7307249
+    },
+    "T_center_z1.8": {
+      "units": "C",
+      "min": 19.999818,
+      "max": 179.38436,
+      "final": 157.82107
+    },
+    "U_door_z1.8": {
+      "units": "m/s",
+      "min": -0.42681718,
+      "max": 1.7101526,
+      "final": 1.3642465
+    },
+    "T_center_z2.2": {
+      "units": "C",
+      "min": 19.999801,
+      "max": 200.05023,
+      "final": 165.38113
+    },
+    "T_room_mean": {
+      "units": "C",
+      "min": 20.0,
+      "max": 133.37427,
+      "final": 132.54066
+    },
+    "source_flux": {
+      "units": "kW/m2",
+      "min": -625.0,
+      "max": 0.0,
+      "final": -625.0
+    }
+  },
+  "run": {
+    "status": "completed",
+    "returncode": 0,
+    "elapsed_wall_s": 1267.0405036178418,
+    "requested_threads": 1,
+    "allocated_thread_hours_estimate": 0.3519556954494005,
+    "executable": "/home/ubuntu/FDS/FDS-6.11.2_SMV-6.11.3/bin/fds",
+    "input": "iso_heat_100kw_200mm_door.fds"
+  }
+}

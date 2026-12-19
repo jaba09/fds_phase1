@@ -1,0 +1,51 @@
+claude: 1 windows (created Wed Dec  9 18:59:13 2026)
+fds-research-agent: 1 windows (created Fri Dec 18 12:32:47 2026)
+gri30: 1 windows (created Sun Nov 15 13:40:02 2026)
+gri30_moe: 1 windows (created Thu Nov 19 15:32:37 2026)
+pc_moe_nox: 1 windows (created Wed Dec  9 13:32:16 2026)
+phase2-half: 1 windows (created Sat Dec 19 13:40:55 2026)
+    PID COMMAND          NI %CPU
+3630587 python           19  190
+3630588 python           19  190
+3630594 python           19  190
+3630593 python           19  190
+3630589 python           19  187
+3630592 python           19  187
+3630590 python           19  187
+3630591 python           19  187
+3671722 ps                0  100
+3630070 2.1.319           0  0.8
+2357773 2.1.319           0  0.4
+Sat Dec 19 12:40:57 UTC 2026
+ 13:40:57 up 39 days, 18:46,  2 users,  load average: 16.68, 16.28, 16.01
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        24Gi       4.3Gi       342Mi        35Gi        38Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   62G   35G  64% /
+16  0      0 4460708 718908 35994880    0    0     0     0 16546 1662 97  1  2  0  0  0
+room steps=24000 max_div_error=2.17446e-10 CFL=0.129172 peak_w=5.0075 jet_u=1.75403 jet_delta_K=181.143 mass_residual_kg=5.11591e-13 energy_residual_J=-2.27448e-05
+	Command being timed: "nice -n 19 results/phase2/half/room room half"
+	User time (seconds): 77.10
+	System time (seconds): 1.74
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:20.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8332
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 348778
+	Voluntary context switches: 1
+	Involuntary context switches: 3050
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16624
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+completed

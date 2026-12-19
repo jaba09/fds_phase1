@@ -1,0 +1,50 @@
+
+ Starting FDS ...
+
+ MPI Process      0 started on sim1
+
+ Reading FDS input file ...
+
+
+ Fire Dynamics Simulator
+
+ Current Date     : December 19, 2026  15:35:57
+ Revision         : FDS-6.11.2-0-g8e4c2c4-release
+ Revision Date    : Sat Nov 14 05:25:02 2026 -0500
+ Compiler         : Intel(R) Fortran Compiler for applications running on Intel(R) 64, Version 2026.1.1 Build 20260724
+ Compilation Date : Nov 14, 2026 11:25:22
+
+ Number of MPI Processes:  1
+
+ MPI version: 4.1
+ MPI library version: Intel(R) MPI Library 2021.18.1 for Linux* OS
+
+ Hypre library version: v3.0.0
+ Sundials library version: v7.5.0
+
+ Job TITLE        : ISO sized idealized transport benchmark
+ Job ID string    : vent_10
+
+ Time Step:       1, Simulation Time:   0.17851 s
+ Time Step:       2, Simulation Time:   0.35702 s
+ Time Step:       3, Simulation Time:   0.53553 s
+ Time Step:       4, Simulation Time:   0.65999 s
+ Time Step:       5, Simulation Time:   0.72620 s
+ Time Step:       6, Simulation Time:   0.78123 s
+ Time Step:       7, Simulation Time:   0.82914 s
+ Time Step:       8, Simulation Time:   0.87706 s
+ Time Step:       9, Simulation Time:   0.91744 s
+ Time Step:      10, Simulation Time:   0.95782 s
+ Time Step:      20, Simulation Time:   1.32636 s
+ Time Step:      30, Simulation Time:   1.62725 s
+ Time Step:      40, Simulation Time:   1.88615 s
+ Time Step:      50, Simulation Time:   2.18702 s
+ Time Step:      60, Simulation Time:   2.54920 s
+ Time Step:      70, Simulation Time:   2.92154 s
+ Time Step:      80, Simulation Time:   3.29388 s
+ Time Step:      90, Simulation Time:   3.66622 s
+ Time Step:     100, Simulation Time:   4.03856 s
+ Time Step:     200, Simulation Time:   7.24399 s
+ Time Step:     281, Simulation Time:  10.00000 s
+
+STOP: FDS completed successfully (CHID: vent_10)
